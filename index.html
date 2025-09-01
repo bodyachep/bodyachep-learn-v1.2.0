@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bodyachep Learn - Освітня платформа</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+    <header class="header">
+    <div class="container">
+        <a href="index.html" class="logo">Bodyachep Learn</a>
+        
+        <nav class="navigation" id="main-nav">
+            <ul>
+                <li><a href="index.html" class="active">Головна</a></li>
+                <li><a href="#">Курси</a></li>
+                <li id="auth-container">
+                    <button id="login-btn" class="btn btn-primary">Увійти через Google</button>
+                </li>
+            </ul>
+        </nav>
+
+        <button class="mobile-menu-btn" id="mobile-menu-btn">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </div>
+</header>
+
+    <main>
+    <section class="hero">
+        <div class="container">
+            <h1>Навчання складним речам простими словами</h1>
+            <p>Перетворіть цікавість на навички. Інтерактивні курси, розроблені для легкого старту та глибокого розуміння.</p>
+            <a href="#featured-courses" class="btn btn-primary">Переглянути курси</a>
+        </div>
+    </section>
+
+    <section class="how-it-works">
+        <div class="container">
+            <h2>Почати дуже просто</h2>
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <h3>Оберіть курс</h3>
+                    <p>Знайдіть тему, яка вас цікавить, від програмування до дизайну.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <h3>Навчайтесь інтерактивно</h3>
+                    <p>Проходьте короткі уроки з тестами та практичними завданнями.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <h3>Отримуйте результат</h3>
+                    <p>Слідкуйте за своїм прогресом та здобувайте нові навички.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="prompt-engineering">
+        <div class="container">
+            <h2>Що таке промптинг і як він пов'язаний з IT та ШІ?</h2>
+            <p class="section-subtitle">Промпти — це мова спілкування з Штучним Інтелектом (ШІ). Опанувавши її, ви зможете давати точні команди та отримувати неймовірні результати.</p>
+            <div class="prompt-grid">
+                <div class="prompt-card">
+                    <h3>Тема 1: Анатомія Промпту</h3>
+                    <p>Хороший промпт — це не просто питання, а чітка інструкція. Він складається з чотирьох частин: Роль, Завдання, Контекст та Формат.</p>
+                    <pre><code><span class="comment">// Роль:</span> Ти — досвідчений копірайтер.
+<span class="comment">// Завдання:</span> Напиши рекламний пост.
+<span class="comment">// Контекст:</span> Для нового бренду кави.
+<span class="comment">// Формат:</span> Текст до 100 слів з емодзі.</code></pre>
+                </div>
+                <div class="prompt-card">
+                    <h3>Тема 2: Основи IT для Промптингу</h3>
+                    <p>Розуміння базових IT-концепцій, таких як "змінна" або "функція", дозволяє створювати складні, гнучкі промпти, які можуть адаптуватися під різні завдання.</p>
+                    <pre><code>Створи опис товару для [назва товару] з такими характеристиками: [список характеристик].</code></pre>
+                </div>
+                <div class="prompt-card">
+                    <h3>Тема 3: Промптинг та ШІ</h3>
+                    <p>Промптинг — це ключ до потужності сучасних ШІ-моделей (як Gemini, GPT). Це нова навичка, яка стає необхідною для розробників, дизайнерів, маркетологів та багатьох інших IT-професій.</p>
+                    <pre><code>Проаналізуй цей код на помилки та запропонуй оптимізацію:
+[вставити фрагмент коду]</code></pre>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="courses" id="featured-courses">
+        <div class="container">
+            <h2>Популярні напрямки</h2>
+            <div class="courses-grid">
+                <div class="course-card">
+                    <div class="course-icon">💻</div>
+                    <h3>Веб-розробка</h3>
+                    <p>Створіть свій перший інтерактивний сайт з нуля, вивчивши HTML, CSS та JavaScript.</p>
+                    <a href="#" class="course-link">Детальніше →</a>
+                </div>
+                <div class="course-card">
+                    <div class="course-icon">🎨</div>
+                    <h3>Основи дизайну</h3>
+                    <p>Дізнайтесь про теорію кольору, композицію та інструменти для створення візуалу.</p>
+                    <a href="#" class="course-link">Детальніше →</a>
+                </div>
+                <div class="course-card">
+                    <div class="course-icon">🤖</div>
+                    <h3>Штучний інтелект</h3>
+                    <p>Зрозумійте, як працюють сучасні нейромережі та як їх використовувати у своїх проєктах.</p>
+                    <a href="#" class="course-link">Детальніше →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="social-links">
+                <a href="https://www.instagram.com/bodyachep/" target="_blank">Instagram</a>
+                <a href="https://t.me/bodyachep" target="_blank">Telegram</a>
+            </div>
+            <p>&copy; 2025 Bodyachep. All rights reserved.</p>
+        </div>
+    </footer>
+            <script type="module" src="js/main.js"></script>
+</body>
+</html>
